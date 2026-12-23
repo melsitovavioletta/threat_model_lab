@@ -9,8 +9,7 @@
     python order_process_model.py --json model.json     (JSON-выгрузка модели)
 """
 from pytm import (
-    TM, Actor, Server, Datastore, Dataflow, Boundary, Classification
-)
+    TM, Actor, Server, Datastore, Dataflow, Boundary, Classification)
 
 tm = TM("Модель угроз: оформление заказа в интернет-магазине")
 tm.description = "Упрощённая архитектура процесса онлайн-покупки"
